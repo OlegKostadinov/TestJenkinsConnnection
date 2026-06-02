@@ -1,5 +1,5 @@
 pipeline{
-  agent VMUbuntu1
+  agent jenkins
 
    stages {
      stage ("Hallo!"){
